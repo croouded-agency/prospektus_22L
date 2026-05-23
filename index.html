@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prospektus, PT Dua Dua Laserindo | 22Laser.com</title>
+  <meta name="description" content="Penawaran akuisisi bisnis konstruksi berbasis digital. Domain 10 tahun, SEO aktif, ekosistem leads organik. Asking price Rp 350.000.000." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── RESET & BASE ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --orange: #E8450A;
+      --orange-light: #D03A08;
+      --orange-dim: rgba(232, 69, 10, 0.09);
+      --black: #EDEAE5;       /* body bg, warm concrete */
+      --dark: #E5E2DB;        /* section alt bg */
+      --dark-2: #FAFAF8;      /* card surface */
+      --dark-3: #EDE9E3;      /* table header */
+      --border: rgba(0,0,0,0.09);
+      --border-orange: rgba(232,69,10,0.28);
+      --text-primary: #1C1917;
+      --text-secondary: #57534E;
+      --text-muted: #A8A29E;
+      --white: #0C0A09;       /* strong headings */
+      --radius: 12px;
+      --radius-lg: 20px;
+      --nav-h: 64px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--black);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: var(--orange); text-decoration: none; }
+    a:hover { color: var(--orange-light); }
+
+    /* ─── UTILITY ──────────────────────────────────────────────── */
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    @media (min-width: 640px) {
+      .container { padding: 0 32px; }
+    }
+    @media (min-width: 1024px) {
+      .container { padding: 0 40px; }
+    }
+    .badge {
+      display: inline-block;
+      background: var(--orange-dim);
+      border: 1px solid var(--border-orange);
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 50px;
+    }
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+
+    /* ─── NAVBAR ───────────────────────────────────────────────── */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      height: var(--nav-h);
+      background: rgba(20, 18, 15, 0.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      align-items: center;
+    }
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo img { height: 28px; width: auto; }
+    .nav-cta { display: none; }
+    @media (min-width: 640px) {
+      .nav-cta {
+        display: flex;
+        align-items: center;
+        background: var(--orange);
+        color: white;
+        font-size: 13px;
+        font-weight: 600;
+        padding: 8px 18px;
+        border-radius: 50px;
+        transition: background 0.2s;
+      }
+      .nav-cta:hover { background: var(--orange-light); color: white; }
+    }
+
+    /* ─── HERO ─────────────────────────────────────────────────── */
+    .hero {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-top: var(--nav-h);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(232,69,10,0.10) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 40% at 80% 80%, rgba(232,69,10,0.05) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero-grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      mask-image: radial-gradient(ellipse 100% 100% at 50% 0%, black 0%, transparent 80%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 48px 20px 96px;
+    }
+    @media (min-width: 640px) {
+      .hero-content { padding: 72px 0 120px; }
+    }
+    .hero-eyebrow { margin-bottom: 24px; }
+    .hero h1 {
+      font-size: clamp(32px, 8vw, 72px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+    }
+    .hero h1 em { font-style: normal; color: var(--orange); }
+    .hero-sub {
+      font-size: clamp(15px, 2.5vw, 18px);
+      color: var(--text-secondary);
+      max-width: 580px;
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--orange);
+      color: white;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--orange-light); color: white; transform: translateY(-1px); }
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--text-secondary);
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px 24px;
+      border-radius: 50px;
+      border: 1px solid var(--border);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-ghost:hover { border-color: var(--text-muted); color: var(--text-primary); }
+    .hero-stats-row {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    @media (min-width: 640px) { .hero-stats-row { margin-top: 64px; } }
+    .hero-stat {
+      background: var(--dark);
+      padding: 18px 12px;
+      text-align: center;
+    }
+    @media (min-width: 640px) { .hero-stat { padding: 22px 18px; } }
+    .hero-stat .num {
+      font-size: clamp(20px, 4vw, 30px);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.1;
+    }
+    .hero-stat .num span { color: var(--orange); }
+    .hero-stat .lbl {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* ─── SECTIONS ─────────────────────────────────────────────── */
+    .section { padding: 80px 0; }
+    .section + .section { border-top: 1px solid var(--border); }
+    .section-header { margin-bottom: 48px; }
+    .section-header h2 {
+      font-size: clamp(26px, 5vw, 42px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .section-header p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      margin-top: 16px;
+      max-width: 640px;
+      line-height: 1.7;
+    }
+    .section-header h2 em { font-style: normal; color: var(--orange); }
+
+    /* ─── ASSET CARDS ──────────────────────────────────────────── */
+    .asset-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 640px) { .asset-grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 900px) { .asset-grid { grid-template-columns: repeat(3, 1fr); } }
+    .asset-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      transition: border-color 0.2s;
+    }
+    .asset-card:hover { border-color: var(--border-orange); }
+    .asset-card .icon { font-size: 28px; margin-bottom: 16px; }
+    .asset-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; color: var(--white); }
+    .asset-card ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .asset-card ul li {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.5;
+    }
+    .asset-card ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--orange);
+      font-size: 11px;
+      top: 2px;
+    }
+    .asset-card .highlight { color: var(--white); font-weight: 600; }
+
+    /* ─── GSC STATS ────────────────────────────────────────────── */
+    .gsc-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 32px;
+    }
+    .gsc-card {
+      background: linear-gradient(135deg, var(--dark-2) 0%, rgba(232,69,10,0.05) 100%);
+      border: 1px solid var(--border-orange);
+      border-radius: var(--radius);
+      padding: 20px 16px;
+      text-align: center;
+    }
+    .gsc-card .val {
+      font-size: clamp(22px, 5vw, 36px);
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+    .gsc-card .val small { color: var(--orange); font-size: 0.65em; }
+    .gsc-card .meta { font-size: 11px; color: var(--text-muted); margin-top: 6px; line-height: 1.4; }
+
+    /* ─── SOCIAL STATS ─────────────────────────────────────────── */
+    .social-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 24px;
+    }
+    @media (min-width: 640px) { .social-row { grid-template-columns: repeat(4, 1fr); } }
+    .social-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .social-card .si { font-size: 24px; flex-shrink: 0; }
+    .social-card .sn { font-size: 18px; font-weight: 800; color: var(--white); line-height: 1; }
+    .social-card .sp { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+    /* ─── INCLUDED LIST ────────────────────────────────────────── */
+    .included-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 640px) { .included-grid { grid-template-columns: 1fr 1fr; } }
+    .included-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      transition: border-color 0.2s;
+    }
+    .included-item:hover { border-color: var(--border-orange); }
+    .included-item .check { color: var(--orange); font-weight: 700; font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+
+    /* ─── LEGAL BOX ────────────────────────────────────────────── */
+    .legal-box {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: grid;
+      gap: 24px;
+    }
+    @media (min-width: 640px) { .legal-box { grid-template-columns: 1fr 1fr; gap: 32px; } }
+    .legal-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .legal-list li {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+      line-height: 1.5;
+    }
+    .legal-list li::before { content: '•'; position: absolute; left: 6px; color: var(--orange); }
+    .legal-note {
+      background: rgba(232,69,10,0.06);
+      border: 1px solid var(--border-orange);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      grid-column: 1 / -1;
+    }
+    .legal-note strong { color: var(--orange); }
+
+    /* ─── WHO IT'S FOR ─────────────────────────────────────────── */
+    .for-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 640px) { .for-grid { grid-template-columns: repeat(3, 1fr); } }
+    .for-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 22px;
+      transition: border-color 0.2s;
+    }
+    .for-card:hover { border-color: var(--border-orange); }
+    .for-card .tag {
+      background: var(--orange-dim);
+      color: var(--orange);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 50px;
+      display: inline-block;
+      margin-bottom: 14px;
+    }
+    .for-card h3 { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 10px; }
+    .for-card p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.6; }
+    .not-for {
+      margin-top: 24px;
+      background: rgba(0,0,0,0.03);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .not-for strong { color: var(--text-secondary); }
+
+    /* ─── PRICING ──────────────────────────────────────────────── */
+    .pricing-box {
+      background: linear-gradient(135deg, var(--dark-2) 0%, rgba(232,69,10,0.06) 100%);
+      border: 1px solid var(--border-orange);
+      border-radius: var(--radius-lg);
+      padding: 40px 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .pricing-box::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 200px; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--orange), transparent);
+    }
+    .pricing-price {
+      font-size: clamp(36px, 8vw, 64px);
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -0.03em;
+      line-height: 1;
+      margin: 16px 0 8px;
+    }
+    .pricing-price sub { font-size: 0.35em; color: var(--text-muted); font-weight: 400; vertical-align: baseline; }
+    .pricing-tag { font-size: 13px; color: var(--text-muted); margin-bottom: 32px; }
+    .pricing-terms {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: left;
+      max-width: 440px;
+      margin: 0 auto 32px;
+    }
+    .pricing-terms .pt-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    .pricing-terms .pt-row .dot { color: var(--orange); font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+
+    /* ─── ROI ──────────────────────────────────────────────────── */
+    .roi-assumptions {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 32px;
+      overflow-x: auto;
+    }
+    .roi-assumptions table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 360px; }
+    .roi-assumptions th {
+      background: var(--dark-3);
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 12px 18px;
+      text-align: left;
+    }
+    .roi-assumptions td {
+      padding: 12px 18px;
+      border-top: 1px solid var(--border);
+      color: var(--text-secondary);
+      line-height: 1.5;
+      vertical-align: top;
+    }
+    .roi-assumptions td:first-child { color: var(--text-primary); font-weight: 500; }
+    .roi-assumptions td strong { color: var(--white); font-weight: 700; }
+    .phases { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 32px; }
+    @media (min-width: 640px) { .phases { grid-template-columns: 1fr 1fr; } }
+    .phase-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .phase-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--border);
+    }
+    .phase-card.traction::after { background: var(--orange); }
+    .phase-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .phase-card.traction .phase-label { color: var(--orange); }
+    .phase-card h3 { font-size: 18px; font-weight: 800; color: var(--white); margin-bottom: 20px; }
+    .phase-metrics { display: flex; flex-direction: column; gap: 10px; }
+    .pm-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 13.5px; }
+    .pm-row .k { color: var(--text-muted); }
+    .pm-row .v { color: var(--white); font-weight: 600; }
+    .pm-row .v.orange { color: var(--orange); }
+    .phase-divider { border-top: 1px solid var(--border); margin: 14px 0; }
+    .roi-summary {
+      background: linear-gradient(135deg, var(--dark-2) 0%, rgba(232,69,10,0.08) 100%);
+      border: 1px solid var(--border-orange);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+    }
+    .roi-summary h3 { font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 20px; }
+    .roi-summary-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    @media (min-width: 640px) { .roi-summary-grid { grid-template-columns: repeat(4, 1fr); } }
+    .roi-sum-item {
+      text-align: center;
+      padding: 16px 10px;
+      background: rgba(0,0,0,0.04);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .roi-sum-item .rsv { font-size: clamp(14px, 3vw, 20px); font-weight: 800; color: var(--white); line-height: 1.1; }
+    .roi-sum-item.highlight .rsv { color: var(--orange); }
+    .roi-sum-item .rsk { font-size: 10px; color: var(--text-muted); margin-top: 4px; line-height: 1.4; }
+    .roi-upside { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .roi-upside li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+    .roi-upside li::before { content: '↑'; color: var(--orange); flex-shrink: 0; font-weight: 700; }
+    .roi-disclaimer {
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      padding: 14px 18px;
+      background: rgba(0,0,0,0.04);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    /* ─── HOW IT WORKS ─────────────────────────────────────────── */
+    .how-grid { display: flex; flex-direction: column; gap: 16px; }
+    .how-card {
+      display: flex;
+      gap: 20px;
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+    .how-num {
+      flex-shrink: 0;
+      width: 44px; height: 44px;
+      border: 2px solid var(--border-orange);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--orange);
+    }
+    .how-body h3 { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .how-body p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.6; }
+
+    /* ─── FAQ ──────────────────────────────────────────────────── */
+    .faq-list { display: flex; flex-direction: column; gap: 8px; }
+    .faq-item {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+    .faq-item.open { border-color: var(--border-orange); }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 22px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      text-align: left;
+    }
+    .faq-q:hover { color: var(--white); }
+    .faq-icon {
+      color: var(--orange);
+      font-size: 18px;
+      flex-shrink: 0;
+      line-height: 1;
+      transition: transform 0.25s;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+    .faq-item.open .faq-a { max-height: 300px; }
+    .faq-a-inner { padding: 0 22px 20px; font-size: 14px; color: var(--text-secondary); line-height: 1.7; }
+
+    /* ─── CONTACT ──────────────────────────────────────────────── */
+    .contact-section { background: var(--dark); }
+    .contact-box {
+      background: linear-gradient(135deg, var(--dark-3) 0%, rgba(232,69,10,0.07) 50%, var(--dark-3) 100%);
+      border: 1px solid var(--border-orange);
+      border-radius: var(--radius-lg);
+      padding: 48px 32px;
+      text-align: center;
+    }
+    .contact-box h2 {
+      font-size: clamp(24px, 5vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .contact-box p {
+      color: var(--text-secondary);
+      font-size: 15px;
+      margin-bottom: 36px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .contact-channels {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .contact-channel {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--dark-3);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 10px 20px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-primary);
+      transition: border-color 0.2s;
+    }
+    .contact-channel:hover { border-color: var(--border-orange); color: var(--white); }
+    .contact-fine { font-size: 12px; color: var(--text-muted); max-width: 460px; margin: 0 auto; line-height: 1.6; }
+
+    /* ─── FOOTER ───────────────────────────────────────────────── */
+    footer {
+      padding: 32px 0;
+      background: #141210;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      text-align: center;
+    }
+    footer img { height: 22px; width: auto; opacity: 0.45; margin: 0 auto 14px; }
+    footer p { font-size: 12px; color: #6B6560; }
+    footer a { color: #A09890; }
+    footer a:hover { color: #C8BFB8; }
+
+    /* ─── STICKY BOTTOM CTA (mobile) ───────────────────────────── */
+    .sticky-cta {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 90;
+      background: rgba(237,234,229,0.97);
+      backdrop-filter: blur(20px);
+      border-top: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      gap: 10px;
+    }
+    .sticky-cta a {
+      flex: 1;
+      text-align: center;
+      padding: 13px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .sticky-cta .s-primary { background: var(--orange); color: white; }
+    .sticky-cta .s-ghost { background: var(--dark-3); color: var(--text-secondary); border: 1px solid var(--border); }
+    @media (min-width: 768px) { .sticky-cta { display: none; } }
+
+    /* ─── RESPONSIVE ───────────────────────────────────────────── */
+    @media (min-width: 768px) {
+      .section { padding: 100px 0; }
+      .hero-content { padding: 80px 0 100px; }
+    }
+    @media (min-width: 1024px) { .section { padding: 120px 0; } }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <a class="nav-logo" href="#hero">
+      <img src="LOGO-22LASER-BARU-2025_white.png" alt="22Laser" />
+    </a>
+    <a href="#contact" class="nav-cta">Mulai Diskusi</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="container hero-content">
+    <div class="hero-eyebrow">
+      <span class="badge">Penawaran Akuisisi Bisnis</span>
+    </div>
+    <h1>Prospektus<br /><em>Bisnis Konstruksi Berbasis Digital.</em></h1>
+    <p class="hero-sub">Mesin lead generation yang sudah terbukti, di industri dimana tidak banyak pemain digitalnya. Domain 10 tahun, SEO aktif, trafik organik tren naik.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Kirim LoI / Mulai Diskusi →</a>
+      <a href="#roi" class="btn-ghost">Lihat Proyeksi ROI</a>
+    </div>
+    <div class="hero-stats-row">
+      <div class="hero-stat">
+        <div class="num"><span>361</span></div>
+        <div class="lbl">Klik Organik<br />3 bln terakhir</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num"><span>16.7K</span></div>
+        <div class="lbl">Impressi<br />Google Search</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num">Rp<span>350</span>jt</div>
+        <div class="lbl">Asking Price<br />Negotiable</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TENTANG 22LASER -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Tentang 22Laser</div>
+      <h2>Dibangun dari nol.<br /><em>Pernah mendominasi</em> Google.</h2>
+      <p>22Laser.com adalah perusahaan konstruksi design-build berbasis di Malang, Indonesia, spesialisasi di laser cutting, facade, interior, dan proyek industri. Dibangun sejak 2016, bermodalkan website dan laptop, bisnis ini pernah menghasilkan 30–60 leads per hari via WhatsApp di masa puncaknya.</p>
+    </div>
+
+    <div class="asset-grid">
+      <div class="asset-card">
+        <div class="icon">🌐</div>
+        <h3>Domain & Website</h3>
+        <ul>
+          <li><span class="highlight">22laser.com</span>, aktif, redesain akhir 2025</li>
+          <li><span class="highlight">22lasers.com</span>, parked sejak 2016</li>
+          <li>Trafik organik naik konsisten tiap bulan</li>
+          <li>1–3 leads/minggu tanpa iklan berbayar</li>
+        </ul>
+      </div>
+      <div class="asset-card">
+        <div class="icon">📈</div>
+        <h3>SEO Authority</h3>
+        <ul>
+          <li>Domain berusia ~10 tahun dengan histori organik kuat</li>
+          <li>Strategi SEO aktif oleh <span class="highlight">Crooud.com</span></li>
+          <li>Roadmap konten & keyword siap dieksekusi</li>
+          <li>Pernah tangani Menard Asia (Prancis)</li>
+        </ul>
+      </div>
+      <div class="asset-card">
+        <div class="icon">⚡</div>
+        <h3>Peak Performance</h3>
+        <ul>
+          <li><span class="highlight">30–60 leads/hari</span> di masa puncak</li>
+          <li>Mendominasi seluruh pencarian "laser cutting" Indonesia</li>
+          <li>Margin historis aktual: <span class="highlight">25–50%</span></li>
+          <li>Deal size historis: Rp 15 jt – 150 jt</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="gsc-row">
+      <div class="gsc-card">
+        <div class="val">361<small>+</small></div>
+        <div class="meta">Klik Organik<br />(3 bln terakhir)</div>
+      </div>
+      <div class="gsc-card">
+        <div class="val">16.7<small>K</small></div>
+        <div class="meta">Google Impressions<br />(3 bln terakhir)</div>
+      </div>
+      <div class="gsc-card">
+        <div class="val">9.9</div>
+        <div class="meta">Rata-rata Posisi<br />Google Search</div>
+      </div>
+    </div>
+
+    <div class="social-row">
+      <div class="social-card">
+        <div class="si">📸</div>
+        <div><div class="sn">1.465</div><div class="sp">Instagram</div></div>
+      </div>
+      <div class="social-card">
+        <div class="si">👥</div>
+        <div><div class="sn">1.700</div><div class="sp">Facebook</div></div>
+      </div>
+      <div class="social-card">
+        <div class="si">📌</div>
+        <div><div class="sn">910</div><div class="sp">Pinterest</div></div>
+      </div>
+      <div class="social-card">
+        <div class="si">💼</div>
+        <div><div class="sn">Aktif</div><div class="sp">LinkedIn</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEGAL ENTITY -->
+<section class="section" id="legal">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Legal Entity</div>
+      <h2>PT Dua Dua Laserindo —<br /><em>bersih, aktif, siap transfer.</em></h2>
+    </div>
+    <div class="legal-box">
+      <div>
+        <ul class="legal-list">
+          <li>Akta pendirian: Juli 2019</li>
+          <li>Status: aktif, pajak dilaporkan rutin (nihil)</li>
+          <li>Tidak ada hutang, tidak ada tanggungan</li>
+          <li>2 pemegang saham (detail tersedia setelah LoI)</li>
+          <li>Tidak pernah ikut tender pemerintah</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="legal-list">
+          <li>Legalitas untuk keperluan profesional: rekening bisnis & kredibilitas klien korporat</li>
+          <li>Perubahan akta ditanggung pembeli</li>
+          <li>Transisi & handover langsung dari founder</li>
+        </ul>
+      </div>
+      <div class="legal-note">
+        <strong>⚠ Catatan:</strong> PT ini tidak memiliki izin usaha jasa konstruksi (IUJK) aktif. Nilai utamanya bukan di legalitasnya, melainkan di ekosistem digitalnya.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UNTUK SIAPA -->
+<section class="section" id="for">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Untuk Siapa</div>
+      <h2><em>Penawaran ini paling relevan</em><br />untuk tiga profil ini.</h2>
+    </div>
+    <div class="for-grid">
+      <div class="for-card">
+        <div class="tag">Kontraktor</div>
+        <h3>Perusahaan Konstruksi</h3>
+        <p>Ingin memperkuat posisi digital tanpa membangun dari nol. Fondasi SEO, domain authority, dan pipeline leads sudah siap.</p>
+      </div>
+      <div class="for-card">
+        <div class="tag">Pengusaha</div>
+        <h3>New Entrant</h3>
+        <p>Ingin masuk ke industri konstruksi atau laser cutting dengan fondasi digital yang sudah ada, bukan mulai dari nol.</p>
+      </div>
+      <div class="for-card">
+        <div class="tag">Investor / Operator</div>
+        <h3>SEO Investor</h3>
+        <p>Paham nilai SEO dan lead generation berbasis konten. Melihat potensi aset digital yang sedang dalam fase recovery dan tren naik.</p>
+      </div>
+    </div>
+    <div class="not-for">
+      <strong>⚠ Ini bukan untuk:</strong> Pembeli yang mencari bisnis dengan cashflow aktif. Saat ini belum ada omset berjalan, yang ada adalah infrastruktur yang siap menghasilkan, dengan trafik yang sudah bergerak naik.
+    </div>
+  </div>
+</section>
+
+<!-- YANG TERMASUK -->
+<section class="section" id="included">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Yang Termasuk</div>
+      <h2>Yang Anda<br /><em>dapatkan saat akuisisi.</em></h2>
+    </div>
+    <div class="included-grid">
+      <div class="included-item">
+        <span class="check">✓</span>
+        <span>Legalitas <strong>PT Dua Dua Laserindo</strong> (perubahan akta ditanggung pembeli)</span>
+      </div>
+      <div class="included-item">
+        <span class="check">✓</span>
+        <span>Domain <strong>22laser.com</strong> (aktif) + <strong>22lasers.com</strong> (parked sejak 2016)</span>
+      </div>
+      <div class="included-item">
+        <span class="check">✓</span>
+        <span>Website baru dengan <strong>implementasi SEO aktif</strong></span>
+      </div>
+      <div class="included-item">
+        <span class="check">✓</span>
+        <span>Seluruh akun media sosial (Instagram, Facebook, Pinterest, LinkedIn)</span>
+      </div>
+      <div class="included-item">
+        <span class="check">✓</span>
+        <span>Email bisnis (setup dibantu)</span>
+      </div>
+      <div class="included-item">
+        <span class="check">✓</span>
+        <span>Strategi SEO detail yang sudah diimplementasikan (dapat dijadikan dokumen resmi)</span>
+      </div>
+      <div class="included-item">
+        <span class="check">✓</span>
+        <span>Panduan strategi pemasaran <strong>1 tahun dari Crooud.com</strong></span>
+      </div>
+      <div class="included-item">
+        <span class="check">✓</span>
+        <span><strong>Transisi & handover</strong> dibantu langsung oleh founder</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Cara Kerja Sistem</div>
+      <h2>Tiga komponen yang<br /><em>perlu dijalankan</em> pemilik baru.</h2>
+    </div>
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="how-num">1</div>
+        <div class="how-body">
+          <h3>Website sebagai hub profesional</h3>
+          <p>22laser.com didesain sebagai mesin lead generation, bukan sekadar brosur online. Tugasnya: muncul di Google ketika calon klien mencari, lalu konversi pengunjung jadi inquiry. Yang perlu dilakukan: eksekusi strategi konten yang sudah disiapkan. Semua sudah dirancang, tinggal dijalankan.</p>
+        </div>
+      </div>
+      <div class="how-card">
+        <div class="how-num">2</div>
+        <div class="how-body">
+          <h3>Social media, pilih satu, konsisten</h3>
+          <p>Tidak perlu aktif di semua platform. Prioritaskan satu channel (LinkedIn untuk klien korporat, Instagram untuk residensial). Posting 2–5x per minggu. Fungsinya bukan untuk viral, tapi membangun kepercayaan ketika calon klien "mengecek" sebelum menghubungi.</p>
+        </div>
+      </div>
+      <div class="how-card">
+        <div class="how-num">3</div>
+        <div class="how-body">
+          <h3>Tim sales (opsional tapi mempercepat)</h3>
+          <p>Dengan website yang tampak profesional dan leads yang masuk organik, seorang sales aktif bisa meningkatkan conversion rate secara signifikan. Bukan keharusan di awal, tapi jelas accelerator yang paling impactful.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROI -->
+<section class="section" id="roi">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Proyeksi ROI</div>
+      <h2><em>Skenario konservatif.</em><br />Data historis nyata.</h2>
+      <p>Angka di bawah menggunakan data historis nyata dari operasi 22Laser sebelumnya, dengan asumsi yang sengaja dipilih paling konservatif, bukan angka peak, bukan margin terbaik.</p>
+    </div>
+
+    <div class="roi-assumptions">
+      <table>
+        <thead>
+          <tr>
+            <th>Parameter</th>
+            <th>Nilai</th>
+            <th>Keterangan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Traffic organik saat ini</td>
+            <td><strong>~120 klik/bln</strong></td>
+            <td>Data GSC 3 bulan terakhir</td>
+          </tr>
+          <tr>
+            <td>Lead masuk</td>
+            <td><strong>6–12/bulan</strong></td>
+            <td>1–3 per minggu, tanpa iklan</td>
+          </tr>
+          <tr>
+            <td>Conversion rate</td>
+            <td><strong>5.7%</strong></td>
+            <td>Angka terbawah dari histori</td>
+          </tr>
+          <tr>
+            <td>Average deal size</td>
+            <td><strong>Rp 50 jt</strong></td>
+            <td>Konservatif (range: 15–150 jt)</td>
+          </tr>
+          <tr>
+            <td>Margin bersih</td>
+            <td><strong>25%</strong></td>
+            <td>Angka terbawah (aktual 25–50%)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="phases">
+      <div class="phase-card">
+        <div class="phase-label">Fase 1 • Bulan 1–6</div>
+        <h3>Warming Up</h3>
+        <div class="phase-metrics">
+          <div class="pm-row"><span class="k">Leads/bulan</span><span class="v">6–12</span></div>
+          <div class="pm-row"><span class="k">Deal/bulan</span><span class="v">~1</span></div>
+          <div class="pm-row"><span class="k">Average deal</span><span class="v">Rp 50 jt</span></div>
+          <div class="phase-divider"></div>
+          <div class="pm-row"><span class="k">Revenue 6 bulan</span><span class="v">~Rp 300 jt</span></div>
+          <div class="pm-row"><span class="k">Gross profit (25%)</span><span class="v orange">~Rp 75 jt</span></div>
+        </div>
+      </div>
+      <div class="phase-card traction">
+        <div class="phase-label">Fase 2 • Bulan 7–12</div>
+        <h3>Traction</h3>
+        <div class="phase-metrics">
+          <div class="pm-row"><span class="k">Leads/bulan</span><span class="v">20–35</span></div>
+          <div class="pm-row"><span class="k">Deal/bulan</span><span class="v">~2</span></div>
+          <div class="pm-row"><span class="k">Average deal</span><span class="v">Rp 50 jt</span></div>
+          <div class="phase-divider"></div>
+          <div class="pm-row"><span class="k">Revenue 6 bulan</span><span class="v">~Rp 600 jt</span></div>
+          <div class="pm-row"><span class="k">Gross profit (25%)</span><span class="v orange">~Rp 150 jt</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi-summary">
+      <h3>Total Tahun Pertama, Skenario Konservatif</h3>
+      <div class="roi-summary-grid">
+        <div class="roi-sum-item">
+          <div class="rsv">~Rp 900jt</div>
+          <div class="rsk">Estimasi total revenue</div>
+        </div>
+        <div class="roi-sum-item">
+          <div class="rsv">~Rp 225jt</div>
+          <div class="rsk">Gross profit (25%)</div>
+        </div>
+        <div class="roi-sum-item">
+          <div class="rsv">Rp 350jt</div>
+          <div class="rsk">Harga akuisisi</div>
+        </div>
+        <div class="roi-sum-item highlight">
+          <div class="rsv">18–24 bln</div>
+          <div class="rsk">Estimasi payback period</div>
+        </div>
+      </div>
+      <ul class="roi-upside">
+        <li>Margin historis aktual bisa 50% → gross profit bisa 2x lipat</li>
+        <li>Conversion rate historis terbaik 30% → deal count bisa 5x dari asumsi di atas</li>
+        <li>Satu proyek di atas Rp 500 jt sudah cukup untuk menutup harga akuisisi penuh</li>
+        <li>Social media aktif + tim sales = accelerator yang tidak diperhitungkan di skenario ini</li>
+      </ul>
+      <div class="roi-disclaimer">
+        Transparansi asumsi: angka di atas menggunakan data historis nyata dengan asumsi yang sengaja dipilih paling konservatif. Tidak ada garansi performa yang bisa diberikan. Yang bisa kami berikan: data transparan, strategi tertulis, dan pendampingan transisi dari founder.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HARGA & SYARAT -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Harga & Syarat</div>
+      <h2><em>Investment & Terms</em></h2>
+    </div>
+    <div class="pricing-box">
+      <span class="badge">Asking Price</span>
+      <div class="pricing-price">Rp 350<sub>juta</sub></div>
+      <div class="pricing-tag">Negotiable untuk pembeli serius</div>
+      <div class="pricing-terms">
+        <div class="pt-row">
+          <span class="dot">→</span>
+          <span>Pembayaran: lump sum, dilakukan bersamaan dengan penandatanganan perubahan akta di hadapan notaris</span>
+        </div>
+        <div class="pt-row">
+          <span class="dot">→</span>
+          <span>Biaya perubahan akta dan notaris: ditanggung pembeli</span>
+        </div>
+        <div class="pt-row">
+          <span class="dot">→</span>
+          <span>Due diligence dimulai setelah Letter of Intent (LoI) diterima</span>
+        </div>
+        <div class="pt-row">
+          <span class="dot">→</span>
+          <span>Dokumen pendukung tersedia setelah pernyataan ketertarikan awal</span>
+        </div>
+      </div>
+      <a href="#contact" class="btn-primary">Kirim LoI Sekarang →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">FAQ</div>
+      <h2>Pertanyaan yang<br /><em>sering ditanyakan.</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Kenapa dijual kalau asetnya bagus?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Alasan jujur: industri konstruksi ternyata tidak cocok untuk saya. Selain karena tidak memiliki background teknis, saya juga tidak punya mindset yang tepat untuk kerasnya industri konstruksi. Seiring usia, saya ingin memilih bisnis yang lebih tenang.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Kenapa tidak dijalankan sendiri saja?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Betul, awalnya itu juga pilihan realistis kami, karena infrastrukturnya sudah siap. Tapi menjalankan bisnis konstruksi membutuhkan komitmen dan modal operasional tinggi serta background teknis yang jauh berbeda dengan menjalankan agensi digital.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Tidak ada omset sama sekali?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Benar. Bisnis ini vakum sejak COVID dan baru dihidupkan kembali akhir 2025. Yang ada saat ini adalah fondasi digital yang sedang tumbuh, bukan bisnis yang sedang berjalan penuh. Ini disampaikan sejujurnya agar ekspektasi pembeli tepat.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Apakah domain dan website bisa langsung menghasilkan leads?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Saat ini leads organik sudah mulai masuk rutin 1–3 per minggu tanpa iklan berbayar sama sekali, dan trafik masih dalam tren naik. Dengan eksekusi strategi SEO yang sudah disiapkan, potensi kembali ke performa puncak (30–60 leads/hari) sangat realistis dalam 12–18 bulan.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Apakah ada garansi performa?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Tidak ada garansi yang bisa diberikan secara bisnis. Yang bisa kami berikan hanyalah data transparan, strategi tertulis, dan pendampingan transisi dari founder yang berpengalaman membangun sistem digitalnya sendiri.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <span class="badge">Mulai Due Diligence</span>
+      <h2 style="margin-top:20px;">Tertarik?<br /><em style="color:var(--orange)">Mulai percakapan.</em></h2>
+      <p>Kirimkan LoI atau nyatakan ketertarikan awal. Dokumen pendukung (akta, data trafik lengkap, strategi SEO) tersedia setelah pernyataan ketertarikan.</p>
+      <div class="contact-channels">
+        <a href="mailto:hi@crooud.com" class="contact-channel">📧 hi@crooud.com</a>
+        <a href="https://wa.me/628123456789" class="contact-channel">📱 WhatsApp</a>
+        <a href="https://22laser.com" target="_blank" rel="noopener" class="contact-channel">🌐 22laser.com</a>
+      </div>
+      <div class="contact-fine">
+        Nomor WhatsApp dan detail kontak lengkap tersedia setelah Anda menyatakan ketertarikan awal.
+        Semua pertanyaan dan diskusi bersifat rahasia.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <img src="LOGO-22LASER-BARU-2025_white.png" alt="22Laser" />
+    <p>PT Dua Dua Laserindo &nbsp;·&nbsp; Malang, Indonesia &nbsp;·&nbsp; <a href="https://22laser.com" target="_blank" rel="noopener">22laser.com</a></p>
+    <p style="margin-top:8px;font-size:11px;color:#444;">Dokumen ini bersifat rahasia dan ditujukan untuk calon pembeli yang serius.</p>
+  </div>
+</footer>
+
+<!-- STICKY BOTTOM CTA -->
+<div class="sticky-cta">
+  <a href="#contact" class="s-primary">Kirim LoI →</a>
+  <a href="#roi" class="s-ghost">Lihat ROI</a>
+</div>
+
+<script>
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  const contactSection = document.getElementById('contact');
+  const stickyCta = document.querySelector('.sticky-cta');
+  new IntersectionObserver(
+    ([entry]) => { stickyCta.style.display = entry.isIntersecting ? 'none' : ''; },
+    { threshold: 0.1 }
+  ).observe(contactSection);
+</script>
+</body>
+</html>
